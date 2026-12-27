@@ -137,5 +137,7 @@ aws-ec2-automation-project/
 
 # 👨‍💻 Author
 
-Tecna Technology
+PRIYANKA RAJAN
+
+
 
