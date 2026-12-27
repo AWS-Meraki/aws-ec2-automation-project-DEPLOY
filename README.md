@@ -139,5 +139,9 @@ aws-ec2-automation-project/
 
 PRIYANKA RAJAN
 
+AWS Cloud Engineer | AWS | DevOps | Linux | Automation
+
+Feel free to connect and explore more cloud automation projects in my GitHub profile.
+
 
 
